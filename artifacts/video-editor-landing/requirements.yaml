@@ -1,0 +1,10 @@
+packages:
+  "framer-motion": "For cinematic scroll animations and complex UI transitions"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to safely merge Tailwind CSS classes"
+
+images: []
+
+notes:
+  - "This is a frontend-only landing page. No API connections are made."
+  - "The design uses a dark-mode-first cinematic aesthetic."
